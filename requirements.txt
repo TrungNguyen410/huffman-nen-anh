@@ -1,0 +1,8 @@
+# Phiên bản đã kiểm thử (Python 3.12.10, Windows 11). Cài: python -m pip install -r requirements.txt
+numpy==2.5.5
+pillow==13.0.0
+matplotlib==3.11.2
+# Kiểm thử
+pytest==9.2.0
+# Tùy chọn, chỉ dùng trong test để đối chứng tính tối ưu (test tự bỏ qua nếu thiếu)
+bitarray==3.12.4

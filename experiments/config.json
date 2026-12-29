@@ -1,0 +1,40 @@
+{
+  "seed": 2026,
+  "lap_thoi_gian": 5,
+  "thu_muc_tong_hop": "data/tong_hop",
+  "tn1": {
+    "bang": ["b", "slide", "a"],
+    "anh": "data/tong_hop/bai3_100x100.png",
+    "bit_nen": 3,
+    "dap_an_tay": {
+      "b": {"tu_ma": {"b5": "1", "b6": "01", "b4": "001", "b1": "0001", "b2": "00000", "b3": "00001"},
+            "L_tb": 2.11, "n2": 30000, "n1": 21100, "r": 1.42, "d_pct": 29.67},
+      "slide": {"do_dai": {"a2": 1, "a6": 2, "a1": 3, "a4": 4, "a3": 5, "a5": 5},
+                "L_tb": 2.2, "r": 1.3636, "d_pct": 26.67},
+      "a": {"L_tb": 2.19, "r": 1.37, "d_pct": 27.00}
+    }
+  },
+  "tn2": {
+    "anh": ["data/chuan/*.png", "data/chuan/*.tif", "data/chuan/*.tiff", "data/chuan/*.bmp",
+            "data/chuan/*.ppm", "data/chuan/*.pgm", "data/tong_hop/man_hinh_tong_hop.png"],
+    "tables": ["shared", "per-channel"]
+  },
+  "tn3": {
+    "anh": ["data/tong_hop/mot_mau_256.png", "data/tong_hop/nhi_phan_256.png",
+            "data/tong_hop/tam_muc_256.png", "data/tong_hop/nhieu_deu_256.png"]
+  },
+  "tn4": {
+    "anh": "tn2",
+    "them": ["data/tong_hop/gradient_256.png"],
+    "predictor": ["none", "left", "up"]
+  },
+  "tn5": {
+    "anh_uu_tien": ["data/chuan/peppers*.png", "data/chuan/*.png", "data/chuan/*.tif*"],
+    "anh_du_phong": "data/tong_hop/anh_tron_512.png",
+    "kich_thuoc": [16, 32, 64, 128, 256, 512]
+  },
+  "tn6": {
+    "anh": "tn2",
+    "jpeg_q": [75, 90]
+  }
+}

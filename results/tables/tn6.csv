@@ -1,0 +1,64 @@
+anh,phuong_phap,n2_byte,kich_thuoc_byte,r,d_pct,bpp,khong_mat_thong_tin,psnr_db,ghi_chu
+airplane,Huffman,786432,658058,1.19508,16.323598,20.082336,True,inf,
+airplane,Huffman+hieu_trai,786432,463289,1.697498,41.089757,14.138458,True,inf,
+airplane,Huffman+hieu_tren,786432,465920,1.687912,40.755208,14.21875,True,inf,
+airplane,RLC,786432,1039620,0.756461,-32.194519,31.726685,True,inf,
+airplane,LZW,786432,884576,0.88905,-12.479655,26.995117,True,inf,mã cố định 12 bit
+airplane,zlib-9,786432,576886,1.363236,26.645152,17.605164,True,inf,
+airplane,PNG optimize,786432,423659,1.856285,46.128972,12.929047,True,inf,Pillow optimize=True
+airplane,JPEG Q75,786432,38679,20.332273,95.081711,1.180389,False,32.607512,mất thông tin
+airplane,JPEG Q90,786432,66889,11.75727,91.494624,2.04129,False,34.076249,mất thông tin
+baboon,Huffman,786432,767138,1.025151,2.453359,23.411194,True,inf,
+baboon,Huffman+hieu_trai,786432,644619,1.219995,18.032455,19.672211,True,inf,
+baboon,Huffman+hieu_tren,786432,670552,1.172813,14.734904,20.463623,True,inf,
+baboon,RLC,786432,1048328,0.750177,-33.301799,31.992432,True,inf,
+baboon,LZW,786432,1044242,0.753113,-32.782237,31.867737,True,inf,mã cố định 12 bit
+baboon,zlib-9,786432,752465,1.045141,4.319127,22.963409,True,inf,
+baboon,PNG optimize,786432,625877,1.256528,20.415624,19.10025,True,inf,Pillow optimize=True
+baboon,JPEG Q75,786432,77244,10.18114,90.177917,2.3573,False,26.207862,mất thông tin
+baboon,JPEG Q90,786432,133277,5.900733,83.052953,4.067291,False,27.945876,mất thông tin
+barbara,Huffman,262144,252804,1.036946,3.562927,7.714966,True,inf,
+barbara,Huffman+hieu_trai,262144,194317,1.349053,25.873947,5.930084,True,inf,
+barbara,Huffman+hieu_tren,262144,184102,1.423906,29.77066,5.618347,True,inf,
+barbara,RLC,262144,489230,0.53583,-86.626434,14.930115,True,inf,
+barbara,LZW,262144,297164,0.882153,-13.35907,9.068726,True,inf,mã cố định 12 bit
+barbara,zlib-9,262144,232818,1.125961,11.186981,7.105042,True,inf,
+barbara,PNG optimize,262144,172491,1.519755,34.199905,5.264008,True,inf,Pillow optimize=True
+barbara,JPEG Q75,262144,44068,5.948625,83.189392,1.344849,False,36.274274,mất thông tin
+barbara,JPEG Q90,262144,72579,3.611844,72.313309,2.214935,False,40.513573,mất thông tin
+cameraman,Huffman,65536,57998,1.12997,11.502075,7.079834,True,inf,
+cameraman,Huffman+hieu_trai,65536,41677,1.572474,36.405945,5.087524,True,inf,
+cameraman,Huffman+hieu_tren,65536,42010,1.56001,35.897827,5.128174,True,inf,
+cameraman,RLC,65536,110774,0.591619,-69.02771,13.522217,True,inf,
+cameraman,LZW,65536,73659,0.889722,-12.394714,8.991577,True,inf,mã cố định 12 bit
+cameraman,zlib-9,65536,47257,1.3868,27.891541,5.768677,True,inf,
+cameraman,PNG optimize,65536,38325,1.710007,41.520691,4.678345,True,inf,Pillow optimize=True
+cameraman,JPEG Q75,65536,10717,6.115144,83.647156,1.308228,False,34.649939,mất thông tin
+cameraman,JPEG Q90,65536,17971,3.646764,72.57843,2.193726,False,39.913986,mất thông tin
+peppers,Huffman,786432,756112,1.0401,3.855387,23.074707,True,inf,
+peppers,Huffman+hieu_trai,786432,455225,1.727568,42.115148,13.892365,True,inf,
+peppers,Huffman+hieu_tren,786432,467883,1.68083,40.5056,14.278656,True,inf,
+peppers,RLC,786432,1014556,0.775149,-29.007467,30.961792,True,inf,
+peppers,LZW,786432,1060472,0.741587,-34.845988,32.363037,True,inf,mã cố định 12 bit
+peppers,zlib-9,786432,678199,1.159589,13.762538,20.696991,True,inf,
+peppers,PNG optimize,786432,425879,1.846609,45.846685,12.996796,True,inf,Pillow optimize=True
+peppers,JPEG Q75,786432,40103,19.610303,94.90064,1.223846,False,34.956092,mất thông tin
+peppers,JPEG Q90,786432,68812,11.428704,91.250102,2.099976,False,37.128771,mất thông tin
+sailboat,Huffman,786432,765909,1.026796,2.609634,23.373688,True,inf,
+sailboat,Huffman+hieu_trai,786432,573935,1.370246,27.020391,17.515106,True,inf,
+sailboat,Huffman+hieu_tren,786432,576509,1.364128,26.69309,17.593658,True,inf,
+sailboat,RLC,786432,1047300,0.750914,-33.171082,31.96106,True,inf,
+sailboat,LZW,786432,1052084,0.747499,-33.779399,32.107056,True,inf,mã cố định 12 bit
+sailboat,zlib-9,786432,716777,1.097178,8.857091,21.874298,True,inf,
+sailboat,PNG optimize,786432,546282,1.439608,30.536652,16.671204,True,inf,Pillow optimize=True
+sailboat,JPEG Q75,786432,52482,14.984795,93.326569,1.601624,False,28.653378,mất thông tin
+sailboat,JPEG Q90,786432,98755,7.963465,87.442652,3.013763,False,29.958267,mất thông tin
+man_hinh_tong_hop,Huffman,768000,417744,1.838447,45.60625,13.0545,True,inf,
+man_hinh_tong_hop,Huffman+hieu_trai,768000,190017,4.041744,75.258203,5.938031,True,inf,
+man_hinh_tong_hop,Huffman+hieu_tren,768000,177786,4.3198,76.850781,5.555813,True,inf,
+man_hinh_tong_hop,RLC,768000,158204,4.854492,79.400521,4.943875,True,inf,
+man_hinh_tong_hop,LZW,768000,210468,3.649011,72.595312,6.577125,True,inf,mã cố định 12 bit
+man_hinh_tong_hop,zlib-9,768000,59019,13.012759,92.315234,1.844344,True,inf,
+man_hinh_tong_hop,PNG optimize,768000,53310,14.406303,93.058594,1.665938,True,inf,Pillow optimize=True
+man_hinh_tong_hop,JPEG Q75,768000,31199,24.616174,95.93763,0.974969,False,35.10293,mất thông tin
+man_hinh_tong_hop,JPEG Q90,768000,43660,17.590472,94.315104,1.364375,False,37.852402,mất thông tin
